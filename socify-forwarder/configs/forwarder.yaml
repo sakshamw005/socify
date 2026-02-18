@@ -1,0 +1,9 @@
+agent:
+  id: auto
+  name: test-host
+  org: demo-org
+
+master:
+  url: http://localhost:8080
+  api_key: testkey
+  timeout: 5s
